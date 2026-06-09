@@ -1,0 +1,9 @@
+{
+  "name": "bug-fix",
+  "version": "1.0.0",
+  "description": "Systematic bug investigation and fix workflow with specialized agents for reproduction, root cause analysis, and regression verification",
+  "author": {
+    "name": "User",
+    "email": "barattaworden@gmail.com"
+  }
+}

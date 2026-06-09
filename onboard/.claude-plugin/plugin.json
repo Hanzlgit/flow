@@ -1,0 +1,9 @@
+{
+  "name": "onboard",
+  "version": "1.0.0",
+  "description": "Codebase onboarding workflow for quickly building a mental model of unfamiliar projects: structure, architecture, conventions, critical paths",
+  "author": {
+    "name": "User",
+    "email": "barattaworden@gmail.com"
+  }
+}

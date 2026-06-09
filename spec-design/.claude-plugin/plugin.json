@@ -1,0 +1,9 @@
+{
+  "name": "spec-design",
+  "version": "1.0.0",
+  "description": "Intent-to-spec workflow: turn a fuzzy idea into a concrete spec with acceptance criteria, alternatives analysis, risk mapping, decomposed into shippable milestones",
+  "author": {
+    "name": "User",
+    "email": "barattaworden@gmail.com"
+  }
+}

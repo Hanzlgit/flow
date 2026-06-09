@@ -1,0 +1,9 @@
+{
+  "name": "scaffold",
+  "version": "1.0.0",
+  "description": "Spec-to-running-skeleton workflow: choose stack, build directory structure, set up CI/lint/test baseline, and produce a walking skeleton — end-to-end minimal runnable version",
+  "author": {
+    "name": "User",
+    "email": "barattaworden@gmail.com"
+  }
+}

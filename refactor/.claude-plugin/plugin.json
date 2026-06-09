@@ -1,0 +1,9 @@
+{
+  "name": "refactor",
+  "version": "1.0.0",
+  "description": "Behavior-preserving refactor workflow with smell detection, incremental application, and verification that observable behavior is unchanged",
+  "author": {
+    "name": "User",
+    "email": "barattaworden@gmail.com"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "audit",
+  "version": "1.0.0",
+  "description": "Deep multi-agent code review for PRs and branches: parallel specialized review passes for correctness, security, and maintainability, with prioritized findings and actionable feedback",
+  "author": {
+    "name": "User",
+    "email": "barattaworden@gmail.com"
+  }
+}

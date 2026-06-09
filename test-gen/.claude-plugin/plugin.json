@@ -1,0 +1,9 @@
+{
+  "name": "test-gen",
+  "version": "1.0.0",
+  "description": "Meaningful test generation workflow with coverage analysis, test case design across happy/edge/error/invariant axes, and quality review to catch tautological tests",
+  "author": {
+    "name": "User",
+    "email": "barattaworden@gmail.com"
+  }
+}
